@@ -1,7 +1,7 @@
 # ash-134 Final Project Video & Outline
 
 ## Video Link
-* **Demo Video Link**: [https://youtu.be/cAyyWMu5xUg]
+* **Demo Video Link**: [https://youtu.be/cAyyWMu5xUg](https://youtu.be/cAyyWMu5xUg)
 
 ---
 
