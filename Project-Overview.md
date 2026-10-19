@@ -50,11 +50,11 @@ In addition to the base Buildroot packages used in previous assignments, this pr
 
 ## 9. Source Code Organization
 * **Buildroot Implementation Repo**: Hosted in this main submission repository: `[貼上你的作業 Repo 網址]`
-* **Application Source Code Repo**: All custom C application scripts and source code will be organized in a dedicated component directory/repo (or integrated via the external tree in `[貼上你的作業 Repo 網址]`).
+* **Application Source Code Repo**: All custom C application scripts and source code will be organized in a dedicated component directory/repo (or integrated via the external tree in `https://github.com/users/ash-134/projects/1`).
 * **Additional Repositories**: GitHub Projects Host Repository: `[等一下第 4 步建好後，貼上你的個人公開 Repo 網址]`
 
 ## 10. Team Members
-* **Individual Project**: Implemented solely by `[填寫你的英文名字或 GitHub 帳號]` (Role: Full-stack Embedded Engineer — Buildroot configuration, C daemon development, testing, and documentation).
+* **Individual Project**: Implemented solely by `asf-134` (Role: Full-stack Embedded Engineer — Buildroot configuration, C daemon development, testing, and documentation).
 
 ## 11. Project Schedule Link
 * Please refer to the **[Schedule Page](./Schedule)** for Sprint planning, GitHub Projects board link, and Sprint 1 issues.
