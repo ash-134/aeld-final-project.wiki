@@ -1,0 +1,60 @@
+Welcome to the aeld-final-project wiki!
+# Project Overview
+
+## 1. Project Goals and Motivation
+The goal of this project is to build a lightweight, custom Embedded Linux system for real-time environmental monitoring and threshold alerting. Using a custom Buildroot image, the system will collect temperature and humidity data (or simulated sensor data via daemon), log it locally, and expose a lightweight web/socket interface for remote monitoring.
+
+### Architecture Diagram
++-------------------------------------------------------+
+|                Target Hardware (RPi 4 / QEMU)         |
+|                                                       |
+|  +-----------------+      I2C/Sim     +------------+  |
+|  | Sensor Daemon   | <--------------  | Sensor HW  |  |
+|  | (C Application) |                  +------------+  |
+|  +--------+--------+                                  |
+|           | IPC / Socket                              |
+|           v                                           |
+|  +-----------------+      HTTP/TCP    +------------+  |
+|  | Web/Socket Svr  | -------------->  | Remote     |  |
+|  | & Alert Logger  |                  | Client PC  |  |
+|  +-----------------+                  +------------+  |
+|  |          Custom Buildroot Linux Image           |  |
++-------------------------------------------------------+
+
+## 2. Target Build System
+* **Buildroot** (Selected for its simplicity, fast build time, and straightforward package customization).
+
+## 3. Hardware Platform
+* **Raspberry Pi 4 Model B** (with **QEMU ARM64 virtual machine** as the primary development and fallback testing target, which is natively supported by the course base platform).
+
+## 4. Open Source Projects / Packages
+In addition to the base Buildroot packages used in previous assignments, this project intends to use:
+* **libgpiod** (for hardware GPIO interaction): https://git.kernel.org/pub/scm/libs/libgpiod/libgpiod.git/
+* **SQLite** or flat-file syslog (for lightweight local data logging): https://www.sqlite.org/index.html
+*(Note: If relying strictly on standard POSIX C sockets and file I/O, no external third-party open-source packages outside the base Buildroot tree are required).*
+
+## 5. Previous Assignment Content Used
+* **AESD Socket Server (`aesdsocket`)**: We will reuse the socket communication and multithreading/daemon framework developed in previous assignments as the backbone for our data transmission server.
+* **Base Buildroot Configuration**: Reusing the rootfs overlay and external tree structure (`base_external`) from previous assignments.
+
+## 6. Previously Discussed Course Content Covered
+* **System Daemons & Process Management**: Running the sensor polling and socket server as background Linux daemons started via init scripts (`S99...`).
+* **POSIX Threads & Synchronization**: Using mutexes to safely share logged sensor data between the polling thread and the network socket thread.
+* **Buildroot External Trees**: Adding custom packages (`Config.in` and `.mk` files) to compile our C application directly into the target root filesystem.
+
+## 7. New Content Not Covered in the Course
+* **I2C / Hardware Sensor Interfacing in Linux User-Space** (or Watchdog Timer integration): Interfacing with Linux `/dev/i2c-*` device nodes (or `/dev/watchdog` for system fault recovery) to ensure high reliability in an embedded environment.
+
+## 8. Integration with Other Courses
+* Not applicable. This project is implemented exclusively for this course.
+
+## 9. Source Code Organization
+* **Buildroot Implementation Repo**: Hosted in this main submission repository: `[貼上你的作業 Repo 網址]`
+* **Application Source Code Repo**: All custom C application scripts and source code will be organized in a dedicated component directory/repo (or integrated via the external tree in `[貼上你的作業 Repo 網址]`).
+* **Additional Repositories**: GitHub Projects Host Repository: `[等一下第 4 步建好後，貼上你的個人公開 Repo 網址]`
+
+## 10. Team Members
+* **Individual Project**: Implemented solely by `[填寫你的英文名字或 GitHub 帳號]` (Role: Full-stack Embedded Engineer — Buildroot configuration, C daemon development, testing, and documentation).
+
+## 11. Project Schedule Link
+* Please refer to the **[Schedule Page](./Schedule)** for Sprint planning, GitHub Projects board link, and Sprint 1 issues.
