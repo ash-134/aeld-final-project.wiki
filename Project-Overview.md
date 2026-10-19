@@ -60,3 +60,5 @@ In addition to the base Buildroot packages used in previous assignments, this pr
 
 ## 11. Project Schedule Link
 * Please refer to the **[Schedule Page](./Schedule)** for Sprint planning, GitHub Projects board link, and Sprint 1 issues.
+## Student Video Demos
+* **ash-134 Video Demo**: [ash-134 Final Project Video](./ash-134-Final-Project-Video)
