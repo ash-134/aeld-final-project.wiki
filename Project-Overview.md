@@ -49,12 +49,14 @@ In addition to the base Buildroot packages used in previous assignments, this pr
 * Not applicable. This project is implemented exclusively for this course.
 
 ## 9. Source Code Organization
-* **Buildroot Implementation Repo**: Hosted in this main submission repository: `https://github.com/users/ash-134/projects/1`
-* **Application Source Code Repo**: All custom C application scripts and source code will be organized in a dedicated component directory/repo (or integrated via the external tree in `https://github.com/users/ash-134/projects/1`).
-* **Additional Repositories**: GitHub Projects Host Repository: `(https://github.com/users/ash-134/projects/1)`
+* **Buildroot Implementation Repo**: Hosted in the main submission repository: https://github.com/ash-134/aeld-final-project
+* **Application Source Code Repo**: All custom C application scripts and source code will be organized in https://github.com/ash-134/aeld-final-project
+* **Additional Repositories**: 
+  * GitHub Projects & Wiki Host Repository: https://github.com/ash-134/aesd-final-project
+  * GitHub Projects Board: https://github.com/users/ash-134/projects/1
 
 ## 10. Team Members
-* **Individual Project**: Implemented solely by `asf-134` (Role: Full-stack Embedded Engineer — Buildroot configuration, C daemon development, testing, and documentation).
+* **Individual Project**: Implemented solely by **ash-134** (Role: Full-stack Embedded Engineer — Buildroot configuration, C daemon development, testing, and documentation).
 
 ## 11. Project Schedule Link
 * Please refer to the **[Schedule Page](./Schedule)** for Sprint planning, GitHub Projects board link, and Sprint 1 issues.
