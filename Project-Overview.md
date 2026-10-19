@@ -49,9 +49,9 @@ In addition to the base Buildroot packages used in previous assignments, this pr
 * Not applicable. This project is implemented exclusively for this course.
 
 ## 9. Source Code Organization
-* **Buildroot Implementation Repo**: Hosted in this main submission repository: `[貼上你的作業 Repo 網址]`
+* **Buildroot Implementation Repo**: Hosted in this main submission repository: `https://github.com/users/ash-134/projects/1`
 * **Application Source Code Repo**: All custom C application scripts and source code will be organized in a dedicated component directory/repo (or integrated via the external tree in `https://github.com/users/ash-134/projects/1`).
-* **Additional Repositories**: GitHub Projects Host Repository: `[等一下第 4 步建好後，貼上你的個人公開 Repo 網址]`
+* **Additional Repositories**: GitHub Projects Host Repository: `(https://github.com/users/ash-134/projects/1)`
 
 ## 10. Team Members
 * **Individual Project**: Implemented solely by `asf-134` (Role: Full-stack Embedded Engineer — Buildroot configuration, C daemon development, testing, and documentation).
